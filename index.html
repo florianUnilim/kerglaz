@@ -108,9 +108,30 @@ Disponible de mi-juillet à fin août
 </p>
       <p class="muted">Le studio donne sur la piscine, qui comme le jardin et la terrasse fait partie des espaces partagés, avec d'éventuels autres voyageurs, ou nous-mêmes.
 </p>
+      <a href="#ensavoirplus" class="btn btn-rouge btn-ensavoirplus">En savoir plus </a>
     </div>
-    <!-- Remplacer ce bloc par les photos du studio Côté Golfe -->
-    <div class="placeholder">Photos du studio Côté Golfe à venir</div>
+    
+    <div class="carousel" aria-label="Photos du studio Côté Golfe">
+      <div class="carousel-viewport">
+        <div class="carousel-track">
+          <div class="carousel-slide"><img src="images/terrasse-table-piscine.jpg" alt="Terrasse ombragée face à la piscine"></div>
+          <div class="carousel-slide"><img src="images/studio-mezzanine.jpg" alt="Chambre mansardée du studio"></div>
+          <div class="carousel-slide"><img src="images/studio-douche.jpg" alt="Salle d'eau du studio"></div>
+          <div class="carousel-slide"><img src="images/studio-lavabo.jpg" alt="Lavabo du studio"></div>
+        </div>
+        <button type="button" class="carousel-prev" aria-label="Photo précédente">‹</button>
+        <button type="button" class="carousel-next" aria-label="Photo suivante">›</button>
+      </div>
+      <div class="carousel-dots" aria-label="Choisir une photo"></div>
+    </div>
+
+    <div class="carousel-lightbox" role="dialog" aria-modal="true" aria-label="Photo du studio Côté Golfe agrandie">
+      <button type="button" class="carousel-lightbox-close" aria-label="Fermer">×</button>
+      <button type="button" class="carousel-lightbox-prev" aria-label="Photo précédente">‹</button>
+      <img src="" alt="">
+      <button type="button" class="carousel-lightbox-next" aria-label="Photo suivante">›</button>
+      <span class="carousel-lightbox-counter" aria-live="polite"></span>
+    </div>
   </div>
 </section>
 
@@ -138,7 +159,7 @@ Le studio donne sur la piscine, qui comme le jardin et la terrasse fait partie d
 </section>
 
 <!-- ============ DANS LES DEUX STUDIOS ============ -->
-<section class="section" style="padding-top:72px;padding-bottom:72px">
+<section id="ensavoirplus" class="section" style="padding-top:72px;padding-bottom:72px">
   <div class="container">
     <h2 class="h2-sm">Dans les deux studios</h2>
     <p class="muted" style="font-size:17px;margin-bottom:28px">À Lasné, lieu-dit de Saint-Armel, sur le terrain de notre maison familiale.</p>
@@ -201,18 +222,26 @@ Le studio donne sur la piscine, qui comme le jardin et la terrasse fait partie d
       </div>
     </div>
 
-    <div class="gallery">
-      <img class="wide" src="images/terrasse-veranda.jpg" alt="Terrasse sous pergola et véranda ouverte">
-      <img src="images/veranda-tournesols.jpg" alt="Véranda avec nappe fleurie et tournesols">
-      <img src="images/veranda-salon.jpg" alt="Coin salon de la véranda">
-      <img src="images/sejour.jpg" alt="Grand séjour lumineux vu d'en haut">
-      <img src="images/salle-a-manger.jpg" alt="Salle à manger avec poêle à bois et tapis coloré">
-      <img class="wide" src="images/salon-escalier.jpg" alt="Salon avec escalier, piano et girafe sculptée">
-      <img src="images/salon-piano.jpg" alt="Coin piano et verrière">
-      <img src="images/salon-tableau.jpg" alt="Canapé bleu sous un grand tableau coloré">
-      <img src="images/sdb-maison.jpg" alt="Salle d'eau avec vasque noire et carreaux patchwork">
-      <img src="images/sdb-maison-2.jpg" alt="Seconde salle d'eau avec fenêtre sur le jardin">
-    </div>
+<div class="gallery">
+  <img class="wide" src="images/terrasse-veranda.jpg" alt="Terrasse sous pergola et véranda ouverte">
+  <img src="images/veranda-tournesols.jpg" alt="Véranda avec nappe fleurie et tournesols">
+  <img src="images/veranda-salon.jpg" alt="Coin salon de la véranda">
+  <img src="images/sejour.jpg" alt="Grand séjour lumineux vu d'en haut">
+  <img src="images/salle-a-manger.jpg" alt="Salle à manger avec poêle à bois et tapis coloré">
+  <img class="wide" src="images/salon-escalier.jpg" alt="Salon avec escalier, piano et girafe sculptée">
+  <img src="images/salon-piano.jpg" alt="Coin piano et verrière">
+  <img src="images/salon-tableau.jpg" alt="Canapé bleu sous un grand tableau coloré">
+  <img src="images/sdb-maison.jpg" alt="Salle d'eau avec vasque noire et carreaux patchwork">
+  <img src="images/sdb-maison-2.jpg" alt="Seconde salle d'eau avec fenêtre sur le jardin">
+</div>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse photo">
+  <button type="button" class="lightbox-close" aria-label="Fermer">×</button>
+  <button type="button" class="lightbox-prev" aria-label="Photo précédente">‹</button>
+  <img src="" alt="">
+  <button type="button" class="lightbox-next" aria-label="Photo suivante">›</button>
+  <span class="lightbox-counter" aria-live="polite"></span>
+</div>
 
     <div class="bon-a-savoir">
       <h3>Bon à savoir</h3>
@@ -298,17 +327,60 @@ Le studio donne sur la piscine, qui comme le jardin et la terrasse fait partie d
   </div>
 </section>
 
+
 <!-- ============ ENTRE GOLFE ET OCÉAN ============ -->
-<section class="section">
+<section class="section lieux-section" aria-labelledby="lieux-title">
   <div class="container">
-    <h2 class="h2" style="margin-bottom:24px">Entre golfe et océan</h2>
-    <div class="grid3">
-      <div><h3 style="font-family:var(--sans);font-size:18px;margin-bottom:8px">Le Golfe à 500 m</h3><p class="muted">Ses sentiers côtiers et la petite plage de Saint-Armel, au bout de la rue.</p></div>
-      <div><h3 style="font-family:var(--sans);font-size:18px;margin-bottom:8px">Côté océan</h3><p class="muted">À 8 km, le château et la plage de Suscinio, puis les plages de Landrezac, le port de Saint-Jacques et la belle plage des Govelins, jusqu'à Arzon et le port du Crouesty.</p></div>
-      <div><h3 style="font-family:var(--sans);font-size:18px;margin-bottom:8px">La pointe de Penvins</h3><p class="muted">Et sa chapelle tournée vers l'océan.</p></div>
-      <div><h3 style="font-family:var(--sans);font-size:18px;margin-bottom:8px">La glisse</h3><p class="muted">Planche à voile, paddle, kayak ou kitesurf : à vous de choisir.</p></div>
-      <div><h3 style="font-family:var(--sans);font-size:18px;margin-bottom:8px">Pour les gourmands</h3><p class="muted">Poussez jusqu'aux viviers de Banastère pour déguster poissons et fruits de mer.</p></div>
-      <div><h3 style="font-family:var(--sans);font-size:18px;margin-bottom:8px">Pour tous</h3><p class="muted">Randonneurs, adeptes de la glisse, pêcheurs à pied, cyclistes, bons vivants ou artistes dans l'âme : vous serez séduits.</p></div>
+    <h2 id="lieux-title" class="h2 lieux-title">Entre golfe et océan</h2>
+
+    <div class="grid3 lieux-grid">
+      <article class="lieu-card">
+        <span class="lieu-tag" aria-hidden="true">✦</span>
+        <h3 class="lieu-card__title">Le Golfe à 500 m</h3>
+        <p class="muted lieu-card__text">
+          Ses sentiers côtiers et la petite plage de Saint-Armel, au bout de la rue.
+        </p>
+      </article>
+
+      <article class="lieu-card">
+        <span class="lieu-tag" aria-hidden="true">✶</span>
+        <h3 class="lieu-card__title">Côté océan</h3>
+        <p class="muted lieu-card__text">
+          À 8 km, le château et la plage de Suscinio, puis les plages de Landrezac, le port de Saint-Jacques et la belle plage des Govelins, jusqu'à Arzon et le port du Crouesty.
+        </p>
+      </article>
+
+      <article class="lieu-card">
+        <span class="lieu-tag" aria-hidden="true">✳</span>
+        <h3 class="lieu-card__title">La pointe de Penvins</h3>
+        <p class="muted lieu-card__text">
+          Et sa chapelle tournée vers l'océan.
+        </p>
+      </article>
+
+      <article class="lieu-card">
+        <span class="lieu-tag" aria-hidden="true">✺</span>
+        <h3 class="lieu-card__title">La glisse</h3>
+        <p class="muted lieu-card__text">
+          Planche à voile, paddle, kayak ou kitesurf : à vous de choisir.
+        </p>
+      </article>
+
+      <article class="lieu-card">
+        <span class="lieu-tag" aria-hidden="true">✻</span>
+        <h3 class="lieu-card__title">Pour les gourmands</h3>
+        <p class="muted lieu-card__text">
+          Poussez jusqu'aux viviers de Banastère pour déguster poissons et fruits de mer.
+        </p>
+      </article>
+
+      <article class="lieu-card">
+        <span class="lieu-tag" aria-hidden="true">✹</span>
+        <h3 class="lieu-card__title">Pour tous</h3>
+        <p class="muted lieu-card__text">
+          Randonneurs, adeptes de la glisse, pêcheurs à pied, cyclistes, bons vivants ou artistes dans l'âme : vous serez séduits.
+        </p>
+      </article>
     </div>
   </div>
 </section>
