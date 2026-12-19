@@ -428,6 +428,25 @@ section[id], header[id] { scroll-margin-top: 96px; }
   text-decoration: underline;
 }
 
+/* Mentions légales */
+.legal-header { background: var(--bleu); }
+.legal-nav { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 18px 48px; }
+.legal-nav .logo { color: #fff; text-decoration: none; }
+.legal-back { color: #fff; text-decoration: none; font-size: 15px; }
+.legal-back:hover { color: #F3C9C2; }
+.legal-page { min-height: calc(100vh - 150px); }
+.legal-intro { max-width: 760px; margin-bottom: 48px; }
+.legal-intro .eyebrow { color: var(--rouge); }
+.legal-intro h1 { margin-bottom: 16px; color: var(--bleu); font-size: 42px; }
+.legal-section { padding: 28px 0; border-top: 1px solid rgba(28, 36, 51, 0.16); }
+.legal-section h2 { margin-bottom: 16px; color: var(--bleu); font-size: 26px; }
+.legal-section p + p { margin-top: 14px; }
+.legal-details > div { display: grid; grid-template-columns: minmax(180px, 1fr) 2fr; gap: 20px; padding: 12px 0; border-top: 1px solid rgba(28, 36, 51, 0.08); }
+.legal-details dt { color: var(--gris); font-weight: 600; }
+.legal-details dd { margin: 0; overflow-wrap: anywhere; }
+.legal-notice { margin-top: 24px; padding: 20px 24px; border-left: 4px solid var(--rouge); background: var(--rose); }
+.legal-notice p { margin-top: 6px; }
+
 /* Responsive */
 @media (max-width: 900px) {
   .lieux-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -449,6 +468,7 @@ section[id], header[id] { scroll-margin-top: 96px; }
   .menu.open { display: flex; }
   .menu a { font-size: 17px; }
   .footer { padding: 24px 20px; }
+  .legal-nav { padding: 16px 20px; }
 }
 
 @media (max-width: 700px) {
@@ -469,6 +489,9 @@ section[id], header[id] { scroll-margin-top: 96px; }
 @media (max-width: 600px) {
   .lieux-grid { grid-template-columns: 1fr; }
   .lieu-card { padding: 18px; }
+  .legal-details > div { grid-template-columns: 1fr; gap: 4px; }
+  .legal-intro h1 { font-size: 34px; }
+  .legal-notice { padding: 16px; }
 }
 
 /* Hauteur homogène sur les cartes d'adresses (après les media queries) */

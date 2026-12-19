@@ -6,4 +6,9 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://florianunilim.github.io/kerglaz/mentions-legales.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
