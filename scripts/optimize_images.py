@@ -10,6 +10,10 @@ names = (
     "studio-lavabo.jpg",
     "studio-mezzanine.jpg",
     "studio-douche.jpg",
+    "studio-cote-ocean-chambre-mansardee.webp",
+    "studio-cote-ocean-espace-de-vie.webp",
+    "studio-cote-ocean-salle-deau.webp",
+    "studio-cote-ocean-acces-mezzanine.webp",
     "terrasse-veranda.jpg",
     "veranda-tournesols.jpg",
     "veranda-salon.jpg",
@@ -37,7 +41,10 @@ for name in names:
         image.thumbnail((1600, 1600), Image.Resampling.LANCZOS)
         if image.mode in ("RGBA", "P"):
             image = image.convert("RGB")
-        image.save(path, optimize=True, quality=82, progressive=True)
+        if path.suffix.lower() == ".webp":
+            image.save(path, "WEBP", quality=82, method=6)
+        else:
+            image.save(path, "JPEG", optimize=True, quality=82, progressive=True)
 
     after = path.stat().st_size
     print(f"{name}: {before / 1024 / 1024:.2f} -> {after / 1024 / 1024:.2f} Mo")

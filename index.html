@@ -193,7 +193,29 @@ Disponible de mi-juillet à fin août
 <section id="ocean" class="section bg-bleu-pale">
   <div class="container">
     <div class="grid2">
-      <img class="photo" style="height:400px" src="images/studio-mezzanine.jpg" alt="Chambre mansardée lambrissée de blanc du studio Côté Océan" width="1600" height="1067" loading="lazy">
+
+      <div class="carousel" aria-label="Photos du studio Côté Océan">
+        <div class="carousel-viewport">
+          <div class="carousel-track">
+            <div class="carousel-slide"><img src="images/studio-cote-ocean-chambre-mansardee.webp" alt="Lit dans la chambre mansardée du studio Côté Océan" width="1600" height="900" loading="lazy"></div>
+            <div class="carousel-slide"><img src="images/studio-cote-ocean-espace-de-vie.webp" alt="Espace de vie du studio Côté Océan avec coin repas et canapé" width="900" height="1600" loading="lazy"></div>
+            <div class="carousel-slide"><img src="images/studio-cote-ocean-salle-deau.webp" alt="Salle d'eau du studio Côté Océan avec lavabo et toilettes" width="900" height="1600" loading="lazy"></div>
+            <div class="carousel-slide"><img src="images/studio-cote-ocean-acces-mezzanine.webp" alt="Échelle menant à la mezzanine du studio Côté Océan" width="1200" height="1600" loading="lazy"></div>
+          </div>
+          <button type="button" class="carousel-prev" aria-label="Photo précédente">‹</button>
+          <button type="button" class="carousel-next" aria-label="Photo suivante">›</button>
+        </div>
+        <div class="carousel-dots" aria-label="Choisir une photo"></div>
+      </div>
+
+      <div class="carousel-lightbox" role="dialog" aria-modal="true" aria-label="Photo du studio Côté Océan agrandie">
+        <button type="button" class="carousel-lightbox-close" aria-label="Fermer">×</button>
+        <button type="button" class="carousel-lightbox-prev" aria-label="Photo précédente">‹</button>
+        <img alt="">
+        <button type="button" class="carousel-lightbox-next" aria-label="Photo suivante">›</button>
+        <span class="carousel-lightbox-counter" aria-live="polite"></span>
+      </div>
+
       <div class="stack">
         <p class="eyebrow" style="color:var(--ocean)">Studio duplex · septembre → début juillet</p>
         <h2 class="h2">Côté Océan</h2>
@@ -203,10 +225,6 @@ Disponible de mi-juillet à fin août
         <p class="note"><strong>À noter :</strong> On monte en mezzanine par une échelle de meunier. La descente peut être délicate pour les personnes à mobilité réduite ou sujettes au vertige.
 </p>
       </div>
-    </div>
-    <div class="duo">
-      <img class="photo" style="height:280px" src="images/studio-douche.jpg" alt="Salle d'eau du studio Côté Océan avec douche" width="1600" height="1067" loading="lazy">
-      <img class="photo" style="height:280px" src="images/studio-lavabo.jpg" alt="Lavabo et sèche-serviettes du studio Côté Océan" width="1600" height="1067" loading="lazy">
     </div>
   </div>
 </section>
@@ -249,7 +267,7 @@ Disponible de mi-juillet à fin août
     <p class="eyebrow" style="color:var(--bleu)">La maison + un studio · mi-juillet → fin août</p>
     <h2 class="h2">La Grande Parenthèse</h2>
     <p class="lead" style="max-width:820px;margin-bottom:32px">L'été, notre maison, fonctionnelle et chaleureuse, est prête à vous accueillir. Objets chinés, couleurs et souvenirs de voyage, égaieront votre séjour. Une maison vivante, pensée pour y vivre de bons moments en famille, ou entre amis. Une cuisine ouverte sur une belle pièce de vie, et une véranda attenante</p>
-    <p>Le studio « côté océan » est loué avec la maison, il apporte une alternative supplémentaire avec sa chambre en duplex, son espace de vie avec télé, sa kitchenette indépendante et sa salle d’eau.
+    <p style="max-width:820px;margin-bottom:32px">Le studio « côté océan » est loué avec la maison, il apporte une alternative supplémentaire avec sa chambre en duplex, son espace de vie avec télé, sa kitchenette indépendante et sa salle d’eau.
 </p>
 
     <div class="grid3" style="margin-bottom:40px">
@@ -301,7 +319,7 @@ Disponible de mi-juillet à fin août
       <div class="grid2" style="gap:28px;align-items:start">
         <div>
           <p><strong>Nos deux chattes</strong></p>
-          <p style="margin-top:6px">Cette maison étant la nôtre, nos deux chattes y restent. Faciles à vivre et câlines, elles comptent sur vous pour les nourrir et changer leur litière : nous nous mettrons d'accord ensemble avant votre séjour.</p>
+          <p style="margin-top:6px">Cette maison étant la nôtre, vous devrez cohabiter avec nos deux chattes. Faciles à vivre et câlines, elles comptent sur vous pour les nourrir et changer leur litière : nous nous mettrons d'accord ensemble avant votre séjour.</p>
         </div>
         <div>
           <p><strong>La piscine</strong></p>
@@ -533,14 +551,9 @@ Disponible de mi-juillet à fin août
 
 <footer class="footer">
   <span>© <span id="annee">2026</span> Ker Glaz · Saint-Armel, Golfe du Morbihan</span>
+  <span><a href="https://florianunilim.github.io/" target="_blank" rel="noopener">Florian D.</a></span>
   <span>Réservation en direct</span>
 </footer>
-
-<!-- Visionneuse photo (galerie) -->
-<div class="lightbox" role="dialog" aria-label="Photo agrandie">
-  <button aria-label="Fermer">×</button>
-  <img alt="">
-</div>
 
 <script src="js/main.js"></script>
 </body>

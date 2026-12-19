@@ -81,15 +81,16 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Carrousel du studio Côté Golfe
-  const carousel = document.querySelector(".carousel");
-  if (carousel) {
+  // Carrousels des studios (Côté Golfe, Côté Océan…) : chaque .carousel est indépendant
+  document.querySelectorAll(".carousel").forEach((carousel) => {
     const track = carousel.querySelector(".carousel-track");
     const slides = Array.from(carousel.querySelectorAll(".carousel-slide"));
     const prevButton = carousel.querySelector(".carousel-prev");
     const nextButton = carousel.querySelector(".carousel-next");
     const dotsContainer = carousel.querySelector(".carousel-dots");
-    const lightbox = document.querySelector(".carousel-lightbox");
+    // La visionneuse est cherchée dans la même <section> que le carrousel
+    const section = carousel.closest("section") || document;
+    const lightbox = section.querySelector(".carousel-lightbox");
     const lightboxImage = lightbox ? lightbox.querySelector("img") : null;
     const lightboxCounter = lightbox ? lightbox.querySelector(".carousel-lightbox-counter") : null;
     let carouselIndex = 0;
@@ -182,7 +183,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     showSlide(0);
     restartAutoplay();
-  }
+  });
 
   // Masquer la navbar au scroll vers le bas, l'afficher au scroll vers le haut
   const nav = document.querySelector(".nav");
